@@ -163,6 +163,9 @@ h2 { font-size: clamp(36px, 4.5vw, 64px); line-height: 1.04; letter-spacing: -.0
 .day-notification { width: 92%; height: auto; filter: drop-shadow(0 12px 16px #20201e20); }
 .download-section { padding-block: 88px; background: #fff8e5; }
 .download-content { max-width: 1100px; }
+.download-message { width: fit-content; max-width: 100%; }
+.download-actions { display: flex; flex-direction: column; align-items: center; text-align: center; }
+.download-actions .download-button { max-width: 100%; }
 .download-brand { display: flex; align-items: center; gap: 20px; margin-bottom: 36px; }
 .download-brand img { border-radius: 18px; filter: drop-shadow(0 5px 9px #6d542614); }
 .download-brand p { font-size: 30px; font-weight: 650; letter-spacing: -.03em; }
@@ -175,6 +178,7 @@ h2 { font-size: clamp(36px, 4.5vw, 64px); line-height: 1.04; letter-spacing: -.0
 .trial-note { max-width: 58ch; font-size: 13px; line-height: 1.6; margin-top: 25px; }
 .compatibility { font-size: 12px; margin-top: 12px; }
 .site-footer { display: flex; align-items: center; flex-wrap: wrap; gap: 26px; padding-block: 40px; }
+.site-footer > .footer-brand, .site-footer > p { align-self: baseline; }
 .footer-brand { font-size: 28px; font-weight: 700; letter-spacing: -.03em; text-decoration: none; }
 .site-footer p { color: var(--muted); font-size: 13px; }
 .site-footer nav { margin-left: auto; display: flex; flex-wrap: wrap; gap: 24px; }
@@ -523,10 +527,13 @@ than keep scrolling.</span>
     <section class="download-section" id="download" aria-labelledby="download-heading">
       <div class="wrap download-content">
         <div class="download-brand"><img src="/assets/home/return-icon.png" width="72" height="72" alt="Return app icon"><div><p translate="no">Return</p><span>Your own words, brought back.</span></div></div>
-        <h2 id="download-heading"><span>Make room for</span><span>what matters to you.</span></h2>
-        <a data-app-store data-placement="homepage-end" class="download-button" href="https://apps.apple.com/app/id6804269652?pt=128983218&amp;ct=return_website&amp;mt=8">Download Return for iPhone<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
-
-        <p class="compatibility">For iPhone · iOS 26.5 or later</p>
+        <div class="download-message">
+          <h2 id="download-heading"><span>Make room for</span><span>what matters to you.</span></h2>
+          <div class="download-actions">
+            <a data-app-store data-placement="homepage-end" class="download-button" href="https://apps.apple.com/app/id6804269652?pt=128983218&amp;ct=return_website&amp;mt=8">Download Return for iPhone<svg class="arrow" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M5 17v4h14v-4"/></svg></a>
+            <p class="compatibility">For iPhone · iOS 26.5 or later</p>
+          </div>
+        </div>
       </div>
     </section>
     <section class="home-guides wrap" aria-labelledby="guides-heading"><h2 id="guides-heading">Find a place to start.</h2><p>Practical guides to personal reminders, text widgets and more intentional screen time, including free iPhone options.</p><ul><li><a href="/guides/rotate-own-text-iphone-widget/">Rotate your own words on a widget.</a></li><li><a href="/guides/reminders-of-your-own-words-iphone/">Get reminders of your own words.</a></li><li><a href="/guides/reduce-screen-time-without-deleting-apps/">Keep your apps. Change your screen time.</a></li></ul><p><a href="/guides/">Explore all guides →</a></p></section>
