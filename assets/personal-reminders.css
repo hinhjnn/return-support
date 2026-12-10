@@ -3,6 +3,28 @@
 .feature-links { display: flex; flex-wrap: wrap; gap: 4px 24px; margin-top: 20px; }
 .feature-links a { display: inline-flex; align-items: center; min-height: 44px; font-size: 16px; line-height: 1.5; }
 .compact-guide { margin-inline: auto; }
+.compact-guide .widget-example { width: min(420px, 100%); margin: 0 auto 40px; }
+.widget-example .widget-screenshot {
+  /* Frame the two real widgets without changing the original screenshot. */
+  --crop-x: 26;
+  --crop-y: 130;
+  --crop-width: 654;
+  --crop-height: 720;
+  position: relative;
+  aspect-ratio: var(--crop-width) / var(--crop-height);
+  overflow: hidden;
+  border-radius: 24px;
+}
+.widget-screenshot img {
+  position: absolute;
+  width: calc(100% * 706 / var(--crop-width));
+  max-width: none;
+  height: auto;
+  left: calc(-100% * var(--crop-x) / var(--crop-width));
+  top: calc(-100% * var(--crop-y) / var(--crop-height));
+}
+.widget-example figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; text-align: center; color: var(--muted); }
+.widget-example + h2 { margin-top: 40px; }
 .compact-guide .notification-example { margin: 28px 0 40px; }
 .notification-example img { width: 100%; height: auto; }
 .notification-example figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--muted); }
