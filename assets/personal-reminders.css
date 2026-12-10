@@ -5,11 +5,11 @@
 .compact-guide { margin-inline: auto; }
 .compact-guide .widget-example { width: min(420px, 100%); margin: 0 auto 40px; }
 .widget-example .widget-screenshot {
-  /* Frame the two real widgets without changing the original screenshot. */
-  --crop-x: 26;
-  --crop-y: 130;
-  --crop-width: 654;
-  --crop-height: 720;
+  /* Preserve the approved framing with the widgets and Return app icon. */
+  --crop-x: 35;
+  --crop-y: 173;
+  --crop-width: 872;
+  --crop-height: 960;
   position: relative;
   aspect-ratio: var(--crop-width) / var(--crop-height);
   overflow: hidden;
@@ -17,7 +17,7 @@
 }
 .widget-screenshot img {
   position: absolute;
-  width: calc(100% * 706 / var(--crop-width));
+  width: calc(100% * 941 / var(--crop-width));
   max-width: none;
   height: auto;
   left: calc(-100% * var(--crop-x) / var(--crop-width));
