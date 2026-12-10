@@ -1,12 +1,82 @@
 /* Language controls and Chinese text rhythm; existing brand styles stay shared. */
-.language-switch {
-  white-space: nowrap;
-  font-weight: 550;
+.language-menu {
+  position: relative;
+  flex: 0 0 auto;
+  color: var(--ink, var(--text));
 }
-.header-actions .language-switch,
-.primary-nav .language-switch {
-  text-decoration: underline;
-  text-underline-offset: 4px;
+.language-toggle {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 10px;
+  border-radius: 50%;
+  cursor: pointer;
+  list-style: none;
+  touch-action: manipulation;
+}
+.language-toggle::-webkit-details-marker { display: none; }
+.language-toggle::marker { content: ""; }
+.language-toggle:hover,
+.language-menu[open] > .language-toggle {
+  background: var(--yellow, var(--background));
+}
+.language-toggle:focus-visible {
+  outline: 3px solid var(--focus);
+  outline-offset: 3px;
+}
+.language-toggle svg,
+.language-check {
+  display: block;
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.5;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.language-options {
+  position: absolute;
+  z-index: 9;
+  top: calc(100% + 8px);
+  right: 0;
+  width: max-content;
+  min-width: 176px;
+  max-width: calc(100vw - 32px);
+  padding: 6px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: var(--paper, var(--surface));
+}
+.language-menu .language-options a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  min-height: 44px;
+  padding: 10px 12px;
+  border-radius: 6px;
+  color: inherit;
+  font-size: 15px;
+  font-weight: 500;
+  line-height: 1.4;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.language-menu .language-options a:hover,
+.language-menu .language-options a:focus-visible {
+  background: var(--yellow, var(--background));
+}
+.language-menu .language-options a:focus-visible {
+  outline: 2px solid var(--focus);
+  outline-offset: -2px;
+}
+.language-menu .language-options a[aria-current="true"] { font-weight: 650; }
+.language-check {
+  width: 16px;
+  height: 16px;
+  flex: 0 0 auto;
 }
 html:lang(zh-Hant) {
   line-break: strict;
@@ -37,7 +107,9 @@ html:lang(zh-Hant) .day-explanation > p {
 }
 @media (max-width: 560px) {
   .header-actions { gap: 10px; }
-  .header-actions .language-switch { font-size: 13px; }
+}
+@media (max-width: 600px) {
+  .primary-nav .language-menu { margin-left: auto; }
 }
 @media (max-width: 360px) {
   .site-header:has(.header-actions) {

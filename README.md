@@ -24,6 +24,8 @@ Product screenshots and illustrative demonstrations are identified on the site; 
 
 `/zh-hant/` contains the homepage, guide index, three guides (own-text widgets, daily reminders and app-opening reminders), support, privacy and terms. The corresponding English pages link to their Chinese versions with reciprocal `hreflang` annotations. Other guides remain in English.
 
-The Chinese pages use shared written Traditional Chinese. Real English screenshots and their original Echo text are retained and labelled as English examples. Tutorial labels follow the available Taiwan/Hong Kong app translations; differences are noted only where needed.
+The Chinese pages use shared written Traditional Chinese. Language menus preserve the current page when switching between English and Chinese. Tutorial labels follow the available Taiwan/Hong Kong app translations; differences are noted only where needed.
+
+Chinese visual examples live in `assets/home/zh-hant/` and `assets/guides/zh-hant/`. They are localized website illustrations made from the existing approved compositions with built-in imagegen, not new native-device captures. Original English assets remain separate. The widget keeps the existing CSS crop. Notification SVG wrappers trim generation canvas margins while retaining the established page dimensions. The writing example and its returning notification use the same words in each language. No private user records are used.
 
 Chinese App Store campaign tokens append `_zh_hant` to the corresponding English token. Consented page views and App Store click events include `content_language`; the consent behavior and collected-data boundaries are unchanged.
