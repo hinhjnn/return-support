@@ -2,7 +2,7 @@
 
 The public website for Return on iPhone: https://withreturn.com/.
 
-This publishing repository contains the approved homepage, eight English guides, support, privacy and terms pages, and their static assets. GitHub Pages serves the `main` branch from its root, with HTTPS on `withreturn.com`.
+This publishing repository contains the approved homepage, ten English guides, support, privacy and terms pages, and their static assets. GitHub Pages serves the `main` branch from its root, with HTTPS on `withreturn.com`.
 
 ## Preview the published files
 

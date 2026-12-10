@@ -147,9 +147,9 @@
     try { target = new URL(link.href); } catch (_) { return; }
     if (target.protocol !== 'https:' || target.hostname !== 'apps.apple.com' || !target.pathname.endsWith('/id6804269652')) return;
     const campaign = target.searchParams.get('ct');
-    if (!/^return_(website|guide_0[1-8])$/.test(campaign || '')) return;
+    if (!/^return_(website|guide_(?:0[1-9]|10))$/.test(campaign || '')) return;
     const placement = link.dataset.placement || 'unspecified';
-    const article = /^0[1-8]$/.test(link.dataset.article || '') ? link.dataset.article : 'home';
+    const article = /^(?:0[1-9]|10)$/.test(link.dataset.article || '') ? link.dataset.article : 'home';
     const details = {
       article_id: article,
       cta_placement: /^[a-z0-9_-]{1,40}$/.test(placement) ? placement : 'unspecified',
