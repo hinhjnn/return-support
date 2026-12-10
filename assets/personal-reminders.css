@@ -28,6 +28,13 @@
 .compact-guide .notification-example { margin: 28px 0 40px; }
 .notification-example img { width: 100%; height: auto; }
 .notification-example figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--muted); }
+.notification-sequence { margin: 0 0 32px; }
+.saved-words-example { padding: 24px 28px; border: 1px solid var(--line); border-radius: 16px; }
+.notification-sequence .example-label { margin: 0; font-size: 14px; line-height: 1.5; font-weight: 550; color: var(--muted); }
+.saved-words-example blockquote { margin: 14px 0 0; font-size: clamp(22px, 3.2vw, 30px); font-weight: 500; line-height: 1.4; }
+.notification-result { margin-top: 28px; }
+.notification-demo-image { width: 100%; height: auto; margin-top: 12px; }
+.notification-sequence figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--muted); }
 .compact-guide .example-words { padding: 24px 28px; border-left: 3px solid var(--yellow); }
 .compact-guide .example-words p { font-size: 22px; line-height: 1.5; }
 .compact-guide .example-words figcaption { margin-top: 12px; font-size: 14px; line-height: 1.5; color: var(--muted); }
@@ -35,4 +42,5 @@
   .hero .download-button { font-size: 16px; padding: 16px 22px; }
   .feature-links { flex-direction: column; align-items: flex-start; gap: 0; }
   .compact-guide .example-words { padding: 18px 20px; }
+  .saved-words-example { padding: 20px; }
 }

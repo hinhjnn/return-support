@@ -40,7 +40,17 @@
 .product-demo { margin-block: 30px; }
 .product-demo > img { width: min(300px, 100%); height: auto; margin-inline: auto; object-fit: contain; }
 .product-demo .banner-demo { width: 100%; max-height: none; }
-.product-demo figcaption { margin-top: 16px; font-size: 13px; line-height: 1.55; color: var(--muted); }
+.product-demo figcaption { margin-top: 16px; font-size: 14px; line-height: 1.55; color: var(--muted); }
+.guide-result { margin-bottom: 52px; }
+.guide-result > h2:first-child { margin-top: 0; }
+.result-demo { text-align: center; }
+.result-demo > img { width: min(260px, 100%); }
+.guide-details { margin-block: 36px; padding-block: 18px; border-block: 1px solid var(--line); }
+.guide-details summary { cursor: pointer; min-height: 44px; padding-block: 8px; font-weight: 600; line-height: 1.5; }
+.guide-details summary::marker { color: var(--muted); }
+.guide-details summary:focus-visible { outline: 3px solid var(--focus); outline-offset: 6px; }
+.details-body { padding-top: 16px; }
+.details-body > h2:first-child { margin-top: 16px; }
 .product-access { margin-top: 28px; }
 .product-access .download-button { display: inline-flex; width: auto; max-width: 100%; font-size: 16px; line-height: 1.4; white-space: normal; padding: 14px 22px; }
 .product-access p { font-size: 14px; line-height: 1.65; color: var(--muted); margin-top: 16px; }
