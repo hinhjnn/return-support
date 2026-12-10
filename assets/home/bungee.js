@@ -11,6 +11,12 @@ const saveLabel = document.querySelector('.save-label');
 const result = document.querySelector('.echo-result');
 const status = document.querySelector('.save-status');
 const example = Array.from(typedWords.textContent);
+const saveCopy = {
+  idle: saveLabel.dataset.save || 'Save',
+  saving: saveLabel.dataset.saving || 'Saving…',
+  saved: saveLabel.dataset.saved || 'Saved',
+  announcement: status.dataset.savedAnnouncement || 'Example saved. The same words are now a notification, with their written date.'
+};
 // The homepage story follows scrolling by default; no playback step is required.
 // Retain the explicit static-view option without changing the default experience.
 const motionRequested = new URLSearchParams(location.search).get('motion') !== 'reduced';
@@ -119,7 +125,7 @@ function updateStory() {
   set('--result-opacity', String(material));
   set('--native-copy-opacity', String(handoff));
   set('--reason-opacity', String(reason));
-  saveLabel.textContent = morph === 1 ? 'Saved' : phase >= .32 || manual ? 'Saving…' : 'Save';
+  saveLabel.textContent = morph === 1 ? saveCopy.saved : phase >= .32 || manual ? saveCopy.saving : saveCopy.idle;
   if (morph < 1) editor.inert = false;
   if (morph < 1 && document.activeElement === result) {
     if (ready) saveButton.focus({ preventScroll: true });
@@ -129,7 +135,7 @@ function updateStory() {
   if (morph === 1 && saveHadFocus) result.focus({ preventScroll: true });
   if (morph === 1) editor.inert = true;
   if (morph === 1 && manual && !manual.announced) {
-    status.textContent = 'Example saved. The same words are now a notification, with their written date.';
+    status.textContent = saveCopy.announcement;
     manual.announced = true;
   }
   root.dataset.scene = reason > .99 ? 'remember' : morph === 1 ? 'notification' : morph > 0 ? 'transforming' : phase >= .32 || manual ? 'saving' : 'writing';

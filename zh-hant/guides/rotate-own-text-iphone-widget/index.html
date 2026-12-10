@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#ffffff">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="robots" content="index,follow">
+  <title>iPhone 自訂文字小工具：讓自己的話自動輪播 | Return</title>
+  <meta name="description" content="把自己的文字、筆記或提醒放上 iPhone 主畫面。用 Return 選擇多句內容、設定更換間隔，讓小工具輪流顯示。">
+  <link rel="canonical" href="https://withreturn.com/zh-hant/guides/rotate-own-text-iphone-widget/">
+  <link rel="alternate" hreflang="en" href="https://withreturn.com/guides/rotate-own-text-iphone-widget/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://withreturn.com/zh-hant/guides/rotate-own-text-iphone-widget/">
+  <link rel="alternate" hreflang="x-default" href="https://withreturn.com/guides/rotate-own-text-iphone-widget/">
+  <link rel="icon" href="/assets/home/return-icon.png" type="image/png">
+  <meta property="og:site_name" content="Return">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="iPhone 自訂文字小工具：讓自己的話自動輪播 | Return">
+  <meta property="og:description" content="把自己的文字、筆記或提醒放上 iPhone 主畫面。用 Return 選擇多句內容、設定更換間隔，讓小工具輪流顯示。">
+  <meta property="og:url" content="https://withreturn.com/zh-hant/guides/rotate-own-text-iphone-widget/">
+  <meta name="twitter:card" content="summary">
+  <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://withreturn.com/zh-hant/guides/rotate-own-text-iphone-widget/#article", "headline": "如何把自己的文字放上 iPhone 小工具，並自動輪播？", "description": "把自己的文字、筆記或提醒放上 iPhone 主畫面。用 Return 選擇多句內容、設定更換間隔，讓小工具輪流顯示。", "mainEntityOfPage": "https://withreturn.com/zh-hant/guides/rotate-own-text-iphone-widget/", "inLanguage": "zh-Hant", "datePublished": "2026-12-10", "dateModified": "2026-12-10", "author": {"@type": "Organization", "name": "Return", "url": "https://withreturn.com/zh-hant/guides/#about-these-guides"}, "publisher": {"@type": "Organization", "name": "Return", "url": "https://withreturn.com/zh-hant/"}}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Return", "item": "https://withreturn.com/zh-hant/"}, {"@type": "ListItem", "position": 2, "name": "使用指南", "item": "https://withreturn.com/zh-hant/guides/"}, {"@type": "ListItem", "position": 3, "name": "如何把自己的文字放上 iPhone 小工具，並自動輪播？", "item": "https://withreturn.com/zh-hant/guides/rotate-own-text-iphone-widget/"}]}]}</script>
+<link rel="stylesheet" href="/assets/home/bungee.css">
+<link rel="stylesheet" href="/assets/guides.css">
+<link rel="stylesheet" href="/assets/personal-reminders.css?v=20261210-widget-icon">
+<script src="/assets/navigation.js" defer></script>
+<meta name="return-analytics-id" content="G-HGEEVW2KSK">
+<style id="analytics-styles">
+#analytics-choice[hidden], [data-analytics-settings][hidden] { display: none !important; }
+#analytics-choice {
+  position: fixed; z-index: 120; right: 20px; bottom: 20px;
+  width: min(420px, calc(100vw - 40px)); padding: 22px; box-sizing: border-box;
+  border: 1px solid #dedbd3; border-radius: 18px; background: #fff;
+  box-shadow: 0 6px 26px rgb(0 0 0 / .1); color: #20201e;
+  font: 400 15px/1.5 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  text-align: left;
+}
+#analytics-choice h2 { margin: 0 0 8px; font-size: 18px; line-height: 1.3; letter-spacing: -.02em; }
+#analytics-choice p { margin: 0 0 14px; font: inherit; color: inherit; }
+#analytics-choice a { color: inherit; text-decoration: underline; text-underline-offset: 3px; }
+.analytics-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.analytics-actions button {
+  flex: 1; min-height: 44px; padding: 10px 14px; cursor: pointer;
+  border: 1px solid #b6b2a8; border-radius: 9px; background: #fff; color: #20201e;
+  font: 600 14px/1.4 -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+.analytics-actions button:hover { background: #fff5d8; }
+.analytics-actions button:focus-visible, [data-analytics-settings]:focus-visible { outline: 2px solid #20201e; outline-offset: 4px; }
+[data-analytics-settings] { border: 0; padding: 6px 0; background: none; color: inherit; cursor: pointer; font: inherit; text-decoration: underline; text-underline-offset: 3px; }
+@media (max-width: 480px) {
+  #analytics-choice { right: 12px; bottom: max(12px, env(safe-area-inset-bottom)); width: calc(100vw - 24px); padding: 18px; }
+}
+
+</style>
+<script src="/assets/analytics.js?v=20261210-l10n" defer></script>
+  <link rel="stylesheet" href="/assets/locales.css?v=20261210">
+</head>
+<body class="reader-page" id="top">
+<a class="skip-link" href="#main">跳至文章</a>
+<header class="site-header"><a class="brand" href="/zh-hant/" aria-label="Return 首頁"><img src="/assets/home/return-icon.png" alt="" width="32" height="32"><span translate="no">Return</span></a><nav class="header-actions" aria-label="主要導覽"><a href="/zh-hant/guides/">使用指南</a><a href="/zh-hant/support/">支援</a><a class="language-switch" href="/guides/rotate-own-text-iphone-widget/" lang="en" hreflang="en" aria-label="以英文閱讀此頁">English</a><button hidden class="menu-button" type="button" aria-label="開啟選單" aria-controls="site-menu" aria-expanded="false"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M5 12h22M5 20h22"/></svg></button></nav></header>
+<main id="main" class="reader-wrap">
+  <nav class="breadcrumbs" aria-label="頁面路徑"><a href="/zh-hant/">Return</a><span aria-hidden="true">/</span><a href="/zh-hant/guides/">使用指南</a></nav>
+  <article data-article="09">
+    <header class="article-heading">
+      <h1>如何把自己的文字放上 iPhone 小工具，並自動輪播？</h1>
+      <p class="byline">作者：<a href="/zh-hant/guides/#about-these-guides">Return 開發者</a> <span aria-hidden="true">·</span> 發布於 <time datetime="2026-12-10">2026 年 12 月 10 日</time></p>
+      <p class="answer">你可以讓 iPhone 小工具固定顯示一句自己寫的話，也可以讓多句內容輪流出現。在 Return 把文字存成「回聲」，選好要顯示的內容，再把小工具加入主畫面。</p>
+    </header>
+    <div class="article-body compact-guide">
+<figure class="widget-example" id="widget-example">
+  <div class="widget-screenshot">
+    <img src="/assets/guides/return-home-screen-widgets-icon.webp" width="941" height="2048" alt="iPhone 主畫面上的 Return 圖示及兩種尺寸的小工具，顯示英文示例：I don’t have to do everything today." decoding="async">
+  </div>
+  <figcaption>同一句話，兩種小工具尺寸。英文畫面示例。</figcaption>
+</figure>
+<div class="product-access">
+  <a class="download-button" href="https://apps.apple.com/app/id6804269652?pt=128983218&amp;ct=return_guide_09_zh_hant&amp;mt=8" data-app-store data-article="09" data-placement="setup" data-moment="day">下載 iPhone 版 Return</a>
+  <p>完成設定後，可體驗個人提醒與小工具五天。之後需會員資格才能繼續使用，不會自動開始訂閱。</p>
+  <p class="product-compatibility">適用於 iPhone，需 iOS 26.5 或以上版本。各地價格以 App Store 顯示為準。<a href="/zh-hant/terms/">會員詳情</a>。</p>
+</div>
+<h2 id="setup">設定文字輪播小工具</h2>
+<ol class="steps">
+  <li><strong>寫下想看到的話。</strong> 在 Return 打開<strong>回聲 → 日常提醒</strong>，點一下 <strong>＋</strong>。輸入文字後，點一下<strong>儲存回聲</strong>。想要輪播，就先儲存至少兩句。</li>
+  <li><strong>選擇要顯示的內容。</strong> 在同一個<strong>日常提醒</strong>分頁打開<strong>主畫面小工具</strong>，選取要顯示的回聲。選一句會固定顯示；選兩句或以上就會輪播。</li>
+  <li><strong>設定多久換一次。</strong> 選好至少兩句後，設定<strong>更換間隔</strong>（香港版為「幾耐換一次」）。你的選擇會自動儲存。</li>
+  <li><strong>加入主畫面。</strong> 長按主畫面空白處，選擇<strong>編輯 → 加入小工具</strong>，找到 <strong>Return</strong>。選擇<strong>回聲輪播</strong>小工具（香港版為「回聲輪換」）的小型或中型尺寸，點一下<strong>加入小工具</strong>，再點<strong>完成</strong>。</li>
+</ol>
+<p class="method-note">需要加入小工具的協助？查看 <a href="https://support.apple.com/zh-tw/118610">Apple 的小工具設定說明</a>。</p>
+
+<h2 id="your-own-words">可以放什麼文字？</h2>
+<p>一句喜歡的話、日記裡的想法、想繼續練習的原因，或一個不想忘記的教訓。</p>
+<p>之後寫了新的回聲，回到<strong>主畫面小工具</strong>，把它也選進去即可。</p>
+
+<h2 id="lock-screen">鎖定畫面也可以用嗎？</h2>
+<p>可以。長按鎖定畫面，選擇<strong>自訂 → 加入小工具</strong>，找到 Return 並加入。關閉選取畫面後，點一下<strong>完成</strong>。主畫面與鎖定畫面都會使用你在 Return 選好的回聲。</p>
+
+<h2 id="updates">為什麼文字還沒有更換？</h2>
+<p>先確認已選取至少兩句回聲。小工具的更新由 iOS 安排，因此設定的間隔不代表每次都會在指定分鐘更換。需要重新整理時，可以先打開 Return。</p>
+<p>想讓自己的話以通知出現？<a href="/zh-hant/guides/reminders-of-your-own-words-iphone/">設定日常文字提醒</a>。</p>
+<div class="product-access">
+  <a class="download-button" href="https://apps.apple.com/app/id6804269652?pt=128983218&amp;ct=return_guide_09_zh_hant&amp;mt=8" data-app-store data-article="09" data-placement="end" data-moment="day">下載 iPhone 版 Return</a>
+</div>
+    </div>
+  </article>
+  <nav class="related-guides" aria-label="更多指南"><h2>相關指南</h2><ul><li><a href="/zh-hant/guides/reminders-of-your-own-words-iphone/">讓自己的話以通知再次出現</a></li><li><a href="/zh-hant/guides/reminder-when-opening-app-iphone/">開啟 App 前，先看到自己的提醒</a></li></ul></nav>
+</main>
+<footer class="site-footer wrap"><a class="footer-brand" href="/zh-hant/" translate="no">Return</a><p>讓自己寫過的話，再次提醒自己。</p><nav aria-label="頁尾導覽"><a href="/zh-hant/guides/">使用指南</a><a href="/zh-hant/support/">支援</a><a href="/zh-hant/privacy/">隱私權</a><a href="/zh-hant/terms/">使用條款</a><button type="button" data-analytics-settings hidden>網站分析設定</button></nav></footer>
+<dialog id="site-menu" aria-label="網站導覽"><div class="menu-top"><a class="brand" href="/zh-hant/" aria-label="Return 首頁"><img src="/assets/home/return-icon.png" alt="" width="32" height="32"><span translate="no">Return</span></a><button class="menu-close" type="button" aria-label="關閉選單" autofocus><svg viewBox="0 0 32 32" aria-hidden="true"><path d="m6 6 20 20M6 26 26 6"/></svg></button></div><nav class="menu-links" aria-label="完整導覽"><a href="/zh-hant/">首頁</a><a href="/zh-hant/guides/">使用指南</a><a href="/zh-hant/#how-it-works">如何使用</a><a href="/zh-hant/#before-apps">開啟 App 前</a><a href="/zh-hant/#while-using">使用 App 期間</a><a href="/zh-hant/#during-the-day">日常提醒</a><a href="/zh-hant/#download">下載 Return</a></nav><a class="menu-support" href="/zh-hant/support/">需要幫忙？查看支援</a></dialog>
+<section id="analytics-choice" role="region" aria-labelledby="analytics-choice-heading" hidden>
+  <h2 id="analytics-choice-heading">幫助我們改善網站。</h2>
+  <p>是否允許 Google Analytics Cookie，用來了解瀏覽次數、流量來源及 App Store 按鈕點擊？你的選擇不影響網站功能。 <a href="/zh-hant/privacy/#website-heading">隱私權說明</a>。</p>
+  <div class="analytics-actions"><button type="button" data-analytics-decline>不用，謝謝</button><button type="button" data-analytics-accept>允許分析</button></div>
+</section>
+</body>
+</html>

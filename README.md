@@ -2,7 +2,7 @@
 
 The public website for Return on iPhone: https://withreturn.com/.
 
-This publishing repository contains the approved homepage, ten English guides, support, privacy and terms pages, and their static assets. GitHub Pages serves the `main` branch from its root, with HTTPS on `withreturn.com`.
+This publishing repository contains the approved English homepage, ten English guides, support, privacy and terms pages, plus a Traditional Chinese pilot and their static assets. GitHub Pages serves the `main` branch from its root, with HTTPS on `withreturn.com`.
 
 ## Preview the published files
 
@@ -19,3 +19,11 @@ Only validated public HTML, CSS, JavaScript, images, crawl metadata and this REA
 The website loads Google Analytics 4 only after a visitor chooses “Allow analytics”. With consent, it uses first-party analytics cookies to measure page views, traffic sources and App Store button clicks. Visitors can change their choice in the footer under “Analytics settings”. App Store links include Apple campaign labels regardless of that choice. [Website privacy details](https://withreturn.com/privacy/#website-heading).
 
 Product screenshots and illustrative demonstrations are identified on the site; website previews do not establish physical-device behavior.
+
+## Traditional Chinese pilot
+
+`/zh-hant/` contains the homepage, guide index, three guides (own-text widgets, daily reminders and app-opening reminders), support, privacy and terms. The corresponding English pages link to their Chinese versions with reciprocal `hreflang` annotations. Other guides remain in English.
+
+The Chinese pages use shared written Traditional Chinese. Real English screenshots and their original Echo text are retained and labelled as English examples. Tutorial labels follow the available Taiwan/Hong Kong app translations; differences are noted only where needed.
+
+Chinese App Store campaign tokens append `_zh_hant` to the corresponding English token. Consented page views and App Store click events include `content_language`; the consent behavior and collected-data boundaries are unchanged.

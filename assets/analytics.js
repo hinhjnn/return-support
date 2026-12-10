@@ -7,6 +7,7 @@
   if (location.origin !== origin || !/^G-[A-Z0-9]+$/.test(id || '') || !canonical || !panel) return;
   const page = new URL(canonical);
   if (page.origin !== origin || page.pathname !== location.pathname) return;
+  const contentLanguage = document.documentElement.lang.toLowerCase() === 'zh-hant' ? 'zh-Hant' : 'en';
 
   const key = 'return-analytics-consent-v1';
   const lifetime = 180 * 24 * 60 * 60;
@@ -30,7 +31,9 @@
   }
   function status(value) {
     document.querySelectorAll('[data-analytics-state]').forEach(node => {
-      node.textContent = value === 'granted' ? 'Website analytics is on in this browser.' : 'Website analytics is off in this browser.';
+      node.textContent = contentLanguage === 'zh-Hant'
+        ? (value === 'granted' ? '此瀏覽器已開啟網站分析。' : '此瀏覽器已關閉網站分析。')
+        : (value === 'granted' ? 'Website analytics is on in this browser.' : 'Website analytics is off in this browser.');
     });
   }
   function removeAnalyticsCookies() {
@@ -46,7 +49,7 @@
   function sendPageView() {
     if (!enabled || pageSent) return;
     pageSent = true;
-    tag('event', 'page_view', {page_location: page.origin + page.pathname, page_title: document.title});
+    tag('event', 'page_view', {page_location: page.origin + page.pathname, page_title: document.title, content_language: contentLanguage});
   }
   function enable() {
     enabled = true;
@@ -147,11 +150,13 @@
     try { target = new URL(link.href); } catch (_) { return; }
     if (target.protocol !== 'https:' || target.hostname !== 'apps.apple.com' || !target.pathname.endsWith('/id6804269652')) return;
     const campaign = target.searchParams.get('ct');
-    if (!/^return_(website|guide_(?:0[1-9]|10))$/.test(campaign || '')) return;
+    if (!/^return_(website|guide_(?:0[1-9]|10))(?:_zh_hant)?$/.test(campaign || '')) return;
+    if ((campaign.endsWith('_zh_hant') ? 'zh-Hant' : 'en') !== contentLanguage) return;
     const placement = link.dataset.placement || 'unspecified';
     const article = /^(?:0[1-9]|10)$/.test(link.dataset.article || '') ? link.dataset.article : 'home';
     const details = {
       article_id: article,
+      content_language: contentLanguage,
       cta_placement: /^[a-z0-9_-]{1,40}$/.test(placement) ? placement : 'unspecified',
       app_store_campaign: campaign,
       transport_type: 'beacon'

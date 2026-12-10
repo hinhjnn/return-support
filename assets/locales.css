@@ -1,0 +1,51 @@
+/* Language controls and Chinese text rhythm; existing brand styles stay shared. */
+.language-switch {
+  white-space: nowrap;
+  font-weight: 550;
+}
+.header-actions .language-switch,
+.primary-nav .language-switch {
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+html:lang(zh-Hant) {
+  line-break: strict;
+}
+html:lang(zh-Hant) h1,
+html:lang(zh-Hant) h2,
+html:lang(zh-Hant) h3,
+html:lang(zh-Hant) .day-pair figcaption strong {
+  letter-spacing: 0;
+  line-height: 1.3;
+}
+html:lang(zh-Hant) .answer,
+html:lang(zh-Hant) .feature-copy > p,
+html:lang(zh-Hant) .day-explanation > p,
+html:lang(zh-Hant) .guides-heading p {
+  line-height: 1.75;
+  letter-spacing: 0;
+}
+html:lang(zh-Hant) .typed-copy,
+html:lang(zh-Hant) .past-echo blockquote,
+html:lang(zh-Hant) .saved-words-example blockquote {
+  letter-spacing: 0;
+  line-height: 1.4;
+}
+html:lang(zh-Hant) .feature-copy > p,
+html:lang(zh-Hant) .day-explanation > p {
+  max-width: 29em;
+}
+@media (max-width: 560px) {
+  .header-actions { gap: 10px; }
+  .header-actions .language-switch { font-size: 13px; }
+}
+@media (max-width: 360px) {
+  .site-header:has(.header-actions) {
+    height: auto;
+    min-height: 76px;
+    gap: 0 12px;
+    flex-wrap: wrap;
+    padding-block: 8px;
+  }
+  .site-header .header-actions { margin-left: auto; }
+}
