@@ -82,7 +82,9 @@
       const params = new URLSearchParams(location.search);
       for (const [utm, field] of Object.entries({utm_source:'campaign_source', utm_medium:'campaign_medium', utm_campaign:'campaign_name', utm_content:'campaign_content'})) {
         const value = params.get(utm);
-        if (value && /^[a-z][a-z0-9_-]{0,59}$/i.test(value)) config[field] = value;
+        // Keep this domain-form source as a fixed label, not a general URL allowance.
+        const knownSearchSource = utm === 'utm_source' && value === 'chatgpt.com';
+        if (value && (knownSearchSource || /^[a-z][a-z0-9_-]{0,59}$/i.test(value))) config[field] = value;
       }
       // Upgraded Google tags can initialize their destination from the js
       // event. Apply defaults first so that initialization cannot send an
