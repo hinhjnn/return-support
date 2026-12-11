@@ -1,4 +1,4 @@
-/* Language controls and Chinese text rhythm; existing brand styles stay shared. */
+/* Language controls and CJK text rhythm; existing brand styles stay shared. */
 .language-menu {
   position: relative;
   flex: 0 0 auto;
@@ -42,7 +42,7 @@
   top: calc(100% + 8px);
   right: 0;
   width: max-content;
-  min-width: 176px;
+  min-width: 220px;
   max-width: calc(100vw - 32px);
   padding: 6px;
   border: 1px solid var(--line);
@@ -78,31 +78,33 @@
   height: 16px;
   flex: 0 0 auto;
 }
-html:lang(zh-Hant) {
+html:is(:lang(zh), :lang(ja)) {
   line-break: strict;
 }
-html:lang(zh-Hant) h1,
-html:lang(zh-Hant) h2,
-html:lang(zh-Hant) h3,
-html:lang(zh-Hant) .day-pair figcaption strong {
+.wordmark { white-space: nowrap; }
+html:lang(ja) .download-button { word-break: keep-all; }
+html:is(:lang(zh), :lang(ja)) h1,
+html:is(:lang(zh), :lang(ja)) h2,
+html:is(:lang(zh), :lang(ja)) h3,
+html:is(:lang(zh), :lang(ja)) .day-pair figcaption strong {
   letter-spacing: 0;
   line-height: 1.3;
 }
-html:lang(zh-Hant) .answer,
-html:lang(zh-Hant) .feature-copy > p,
-html:lang(zh-Hant) .day-explanation > p,
-html:lang(zh-Hant) .guides-heading p {
+html:is(:lang(zh), :lang(ja)) .answer,
+html:is(:lang(zh), :lang(ja)) .feature-copy > p,
+html:is(:lang(zh), :lang(ja)) .day-explanation > p,
+html:is(:lang(zh), :lang(ja)) .guides-heading p {
   line-height: 1.75;
   letter-spacing: 0;
 }
-html:lang(zh-Hant) .typed-copy,
-html:lang(zh-Hant) .past-echo blockquote,
-html:lang(zh-Hant) .saved-words-example blockquote {
+html:is(:lang(zh), :lang(ja)) .typed-copy,
+html:is(:lang(zh), :lang(ja)) .past-echo blockquote,
+html:is(:lang(zh), :lang(ja)) .saved-words-example blockquote {
   letter-spacing: 0;
   line-height: 1.4;
 }
-html:lang(zh-Hant) .feature-copy > p,
-html:lang(zh-Hant) .day-explanation > p {
+html:is(:lang(zh), :lang(ja)) .feature-copy > p,
+html:is(:lang(zh), :lang(ja)) .day-explanation > p {
   max-width: 29em;
 }
 @media (max-width: 560px) {
@@ -110,6 +112,9 @@ html:lang(zh-Hant) .day-explanation > p {
 }
 @media (max-width: 600px) {
   .primary-nav .language-menu { margin-left: auto; }
+  /* The existing expanded menu retains these links when space is limited. */
+  .header-actions:has(.menu-button:not([hidden])) > a { display: none; }
+  .site-header > .brand { flex-shrink: 0; }
 }
 @media (max-width: 360px) {
   .site-header:has(.header-actions) {

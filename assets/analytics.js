@@ -7,7 +7,18 @@
   if (location.origin !== origin || !/^G-[A-Z0-9]+$/.test(id || '') || !canonical || !panel) return;
   const page = new URL(canonical);
   if (page.origin !== origin || page.pathname !== location.pathname) return;
-  const contentLanguage = document.documentElement.lang.toLowerCase() === 'zh-hant' ? 'zh-Hant' : 'en';
+  const language = document.documentElement.lang.toLowerCase();
+  const locales = {
+    en: {name: 'en', suffix: '', on: 'Website analytics is on in this browser.', off: 'Website analytics is off in this browser.'},
+    'zh-hant': {name: 'zh-Hant-HK', suffix: '_zh_hant', on: '此瀏覽器已開啟網站分析。', off: '此瀏覽器已關閉網站分析。'},
+    'zh-hant-hk': {name: 'zh-Hant-HK', suffix: '_zh_hant', on: '此瀏覽器已開啟網站分析。', off: '此瀏覽器已關閉網站分析。'},
+    'zh-hant-tw': {name: 'zh-Hant-TW', suffix: '_zh_tw', on: '此瀏覽器已開啟網站分析。', off: '此瀏覽器已關閉網站分析。'},
+    'zh-hans': {name: 'zh-Hans', suffix: '_zh_hans', on: '此浏览器已开启网站分析。', off: '此浏览器已关闭网站分析。'},
+    ja: {name: 'ja', suffix: '_ja', on: 'このブラウザではアクセス解析が有効です。', off: 'このブラウザではアクセス解析が無効です。'}
+  };
+  const locale = locales[language];
+  if (!locale) return;
+  const contentLanguage = locale.name;
 
   const key = 'return-analytics-consent-v1';
   const lifetime = 180 * 24 * 60 * 60;
@@ -31,9 +42,7 @@
   }
   function status(value) {
     document.querySelectorAll('[data-analytics-state]').forEach(node => {
-      node.textContent = contentLanguage === 'zh-Hant'
-        ? (value === 'granted' ? '此瀏覽器已開啟網站分析。' : '此瀏覽器已關閉網站分析。')
-        : (value === 'granted' ? 'Website analytics is on in this browser.' : 'Website analytics is off in this browser.');
+      node.textContent = value === 'granted' ? locale.on : locale.off;
     });
   }
   function removeAnalyticsCookies() {
@@ -152,8 +161,8 @@
     try { target = new URL(link.href); } catch (_) { return; }
     if (target.protocol !== 'https:' || target.hostname !== 'apps.apple.com' || !target.pathname.endsWith('/id6804269652')) return;
     const campaign = target.searchParams.get('ct');
-    if (!/^return_(website|guide_(?:0[1-9]|10))(?:_zh_hant)?$/.test(campaign || '')) return;
-    if ((campaign.endsWith('_zh_hant') ? 'zh-Hant' : 'en') !== contentLanguage) return;
+    const campaignMatch = /^return_(website|guide_(?:0[1-9]|10))(_zh_hant|_zh_tw|_zh_hans|_ja)?$/.exec(campaign || '');
+    if (!campaignMatch || (campaignMatch[2] || '') !== locale.suffix) return;
     const placement = link.dataset.placement || 'unspecified';
     const article = /^(?:0[1-9]|10)$/.test(link.dataset.article || '') ? link.dataset.article : 'home';
     const details = {

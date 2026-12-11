@@ -2,7 +2,7 @@
 
 The public website for Return on iPhone: https://withreturn.com/.
 
-This publishing repository contains the approved English homepage, ten English guides, support, privacy and terms pages, plus a Traditional Chinese pilot and their static assets. GitHub Pages serves the `main` branch from its root, with HTTPS on `withreturn.com`.
+This publishing repository contains the Return homepage, ten guides, support, privacy and terms in five locales, together with their static assets. GitHub Pages serves the `main` branch from its root, with HTTPS on `withreturn.com`.
 
 ## Preview the published files
 
@@ -20,12 +20,26 @@ The website loads Google Analytics 4 only after a visitor chooses “Allow analy
 
 Product screenshots and illustrative demonstrations are identified on the site; website previews do not establish physical-device behavior.
 
-## Traditional Chinese pilot
+## Languages and regions
 
-`/zh-hant/` contains the homepage, guide index, three guides (own-text widgets, daily reminders and app-opening reminders), support, privacy and terms. The corresponding English pages link to their Chinese versions with reciprocal `hreflang` annotations. Other guides remain in English.
+Each locale has 15 pages: the homepage, guide index, all ten guides, support, privacy and terms.
 
-The Chinese pages use shared written Traditional Chinese. Language menus preserve the current page when switching between English and Chinese. Tutorial labels follow the available Taiwan/Hong Kong app translations; differences are noted only where needed.
+| Locale | URL prefix | HTML language | Search alternate | Campaign suffix |
+| --- | --- | --- | --- | --- |
+| English | `/` | `en` | `en` | none |
+| Traditional Chinese — Hong Kong | `/zh-hant/` | `zh-Hant-HK` | `zh-HK` | `_zh_hant` |
+| Traditional Chinese — Taiwan | `/zh-tw/` | `zh-Hant-TW` | `zh-TW` | `_zh_tw` |
+| Simplified Chinese | `/zh-hans/` | `zh-Hans` | `zh-Hans` | `_zh_hans` |
+| Japanese | `/ja/` | `ja` | `ja` | `_ja` |
 
-Chinese visual examples live in `assets/home/zh-hant/` and `assets/guides/zh-hant/`. They are localized website illustrations made from the existing approved compositions with built-in imagegen, not new native-device captures. English assets remain separate. The widget keeps the existing CSS crop. Notification examples in both languages use transparent cutouts with smooth continuous SVG masks, while retaining the established page dimensions. The animated homepage notification uses one continuous SVG surface, the existing Return icon and live labels rather than sliced image fragments. The writing example and its returning notification use the same words in each language. No private user records are used.
+The existing `/zh-hant/` URLs and campaign tokens are preserved for Hong Kong. Hong Kong and Taiwan have separate vocabulary and examples. Simplified Chinese is a language edition, not a claim of availability or pricing in any particular App Store region.
 
-Chinese App Store campaign tokens append `_zh_hant` to the corresponding English token. Consented page views and App Store click events include `content_language`; the consent behavior and collected-data boundaries are unchanged.
+The globe menu preserves the equivalent page across all five locales, with no automatic language redirect. Each page has a self-canonical and reciprocal HTML `hreflang` links, plus `zh-Hant` pointing to the Hong Kong edition for unspecified Traditional Chinese and `x-default` pointing to English. The sitemap lists all 75 public page URLs. Metadata, visible copy, accessible labels and structured article data are localized.
+
+## Localized illustrations
+
+Localized examples live in `assets/home/{locale}/` and `assets/guides/{locale}/`. The current Chinese and Japanese illustrations are precise SVG drawings with localized text, based on the existing approved compositions; they are not new native-device captures. Example captions remain visible. English screenshots and illustrations remain separate. Old raster assets are retained so existing image URLs continue to work.
+
+The widget keeps the approved CSS crop, both widget sizes and the adjacent Return icon. Notification illustrations use one uninterrupted rounded surface with transparent outer corners. The animated homepage notification uses the existing Return icon and live text. Written and resurfaced examples use the same words in each language. No private user records are used.
+
+Consented page views and App Store click events include the five-locale `content_language` value. Hong Kong is now recorded as `zh-Hant-HK`; historical `zh-Hant` events belong to the earlier shared Traditional Chinese pilot and should not be reclassified as regional observations. Consent behavior, attribution sanitization and collected-data boundaries are unchanged. No analytics request is made before consent, and translated setup instructions do not establish physical-device reliability.
