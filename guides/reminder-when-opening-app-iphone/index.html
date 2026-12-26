@@ -78,6 +78,19 @@
   .article-heading .answer a[href="#return-option"] {display:inline-block;max-width:100%;}
 }
 </style>
+<style>
+/* Allow focused links, access terms and the footer to scroll clear of the fixed panel. */
+@media screen {
+  :root:has(body > #analytics-choice:not([hidden])) {
+    --reading-space: clamp(0px, 100svh - 92px, 20rem + env(safe-area-inset-bottom, 0px));
+    scroll-padding-bottom: var(--reading-space);
+  }
+  body:has(> #analytics-choice:not([hidden])) { padding-bottom: var(--reading-space); }
+  body:has(> #analytics-choice:not([hidden])) .download-button {
+    scroll-margin-bottom: clamp(0px, 100svh - var(--reading-space) - 6rem, 10rem);
+  }
+}
+</style>
 </head>
 <body class="reader-page" id="top">
 <a class="skip-link" href="#main">Skip to article</a>
