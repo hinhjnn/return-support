@@ -23,7 +23,7 @@
   <meta property="og:description" content="把自己的文字、笔记或提醒放上 iPhone 主屏幕。用 Return 选择多句内容、设置更换间隔，让小组件轮流显示。">
   <meta property="og:url" content="https://withreturn.com/zh-hans/guides/rotate-own-text-iphone-widget/">
   <meta name="twitter:card" content="summary">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://withreturn.com/zh-hans/guides/rotate-own-text-iphone-widget/#article","headline":"如何把自己的文字放上 iPhone 小组件，并轮流显示？","description":"把自己的文字、笔记或提醒放上 iPhone 主屏幕。用 Return 选择多句内容、设置更换间隔，让小组件轮流显示。","mainEntityOfPage":"https://withreturn.com/zh-hans/guides/rotate-own-text-iphone-widget/","inLanguage":"zh-Hans","datePublished":"2026-12-10","dateModified":"2026-12-11","author":{"@type":"Organization","name":"Return","url":"https://withreturn.com/zh-hans/"},"publisher":{"@type":"Organization","name":"Return","url":"https://withreturn.com/zh-hans/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Return","item":"https://withreturn.com/zh-hans/"},{"@type":"ListItem","position":2,"name":"使用指南","item":"https://withreturn.com/zh-hans/guides/"},{"@type":"ListItem","position":3,"name":"如何把自己的文字放上 iPhone 小组件，并轮流显示？","item":"https://withreturn.com/zh-hans/guides/rotate-own-text-iphone-widget/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://withreturn.com/zh-hans/guides/rotate-own-text-iphone-widget/#article","headline":"用 iPhone 小组件轮流显示自己的话","description":"把自己的文字、笔记或提醒放上 iPhone 主屏幕。用 Return 选择多句内容、设置更换间隔，让小组件轮流显示。","mainEntityOfPage":"https://withreturn.com/zh-hans/guides/rotate-own-text-iphone-widget/","inLanguage":"zh-Hans","datePublished":"2026-12-10","dateModified":"2026-12-30","author":{"@type":"Organization","name":"Return","url":"https://withreturn.com/zh-hans/"},"publisher":{"@type":"Organization","name":"Return","url":"https://withreturn.com/zh-hans/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Return","item":"https://withreturn.com/zh-hans/"},{"@type":"ListItem","position":2,"name":"使用指南","item":"https://withreturn.com/zh-hans/guides/"},{"@type":"ListItem","position":3,"name":"用 iPhone 小组件轮流显示自己的话","item":"https://withreturn.com/zh-hans/guides/rotate-own-text-iphone-widget/"}]}]}</script>
 <link rel="stylesheet" href="/assets/home/bungee.css">
 <link rel="stylesheet" href="/assets/guides.css">
 <link rel="stylesheet" href="/assets/personal-reminders.css?v=20261210-widget-icon">
@@ -64,6 +64,20 @@
   <meta property="og:locale:alternate" content="zh_HK">
   <meta property="og:locale:alternate" content="zh_TW">
   <meta property="og:locale:alternate" content="ja_JP">
+
+<style id="widget-reading">
+article[data-article="09"] #before-install + .widget-example { margin-block-start: 32px; }
+@media (max-width: 700px) {
+  .reader-wrap:has(> article[data-article="09"]) > .breadcrumbs { padding-block: 12px; }
+  article[data-article="09"] .article-heading { margin-block: 12px 20px; }
+  article[data-article="09"] .byline { margin-top: 12px; }
+  article[data-article="09"] .answer { margin-top: 16px; }
+  article[data-article="09"] #before-install { margin-top: 0; }
+  article[data-article="09"] #before-install p + p { margin-top: 8px; }
+  article[data-article="09"] #before-install .download-button { margin-top: 18px; }
+  article[data-article="09"] #before-install + .widget-example { margin-block-start: 24px; }
+}
+</style>
 </head>
 <body class="reader-page" id="top">
 <a class="skip-link" href="#main">跳至文章</a>
@@ -72,28 +86,29 @@
   <nav class="breadcrumbs" aria-label="页面路径"><a href="/zh-hans/">Return</a><span aria-hidden="true">/</span><a href="/zh-hans/guides/">使用指南</a></nav>
   <article data-article="09">
     <header class="article-heading">
-      <h1>如何把自己的文字放上 iPhone 小组件，并轮流显示？</h1>
+      <h1>用 iPhone 小组件轮流显示自己的话</h1>
       <p class="byline">作者：Return 开发者 <span aria-hidden="true">·</span> 发布于 <time datetime="2026-12-10">2026 年 12 月 10 日</time></p>
-      <p class="answer">你可以让 iPhone 小组件固定显示一句自己写的话，也可以让多句内容轮流出现。在 Return 把文字存成“回声”，选好要显示的内容，再把小组件加入主屏幕。</p>
+      <p class="answer">在 Return 里选一句自己写的话，固定显示在 iPhone 小组件上。选两句或更多就会轮流显示。 <a href="#widget-example">查看小组件示例</a></p>
     </header>
     <div class="article-body compact-guide">
+<div class="product-access" id="before-install">
+  <p class="product-compatibility">iPhone 需使用 iOS 26.5 或更高版本。设置时需允许访问“屏幕使用时间”，并至少选择一个 App。</p>
+  <p>新用户完成设置后可体验五天，不会自动订阅。之后添加或编辑文字、接收个人提醒需要会员资格。</p>
+  <a class="download-button" href="https://apps.apple.com/app/id6804269652?pt=128983218&amp;ct=return_guide_09_zh_hans&amp;mt=8" data-app-store data-article="09" data-placement="setup" data-moment="day">下载 iPhone 版 Return</a>
+</div>
+
 <figure class="widget-example" id="widget-example">
   <div class="widget-screenshot">
     <img src="/assets/guides/zh-hans/return-home-screen-widgets.svg?v=20261211-locales" width="941" height="2048" alt="iPhone 主屏幕示例：Return 图标旁的两种尺寸小组件，显示“今天不用把所有事都做完。”" decoding="async">
   </div>
   <figcaption>同一句话，两种小组件尺寸。画面示例。</figcaption>
 </figure>
-<div class="product-access">
-  <a class="download-button" href="https://apps.apple.com/app/id6804269652?pt=128983218&amp;ct=return_guide_09_zh_hans&amp;mt=8" data-app-store data-article="09" data-placement="setup" data-moment="day">下载 iPhone 版 Return</a>
-
-  <p class="product-compatibility">适用于 iPhone · 需要 iOS 26.5 或更高版本</p>
-</div>
 <h2 id="setup">设置文字轮换小组件</h2>
 <ol class="steps">
-  <li><strong>写下想看到的话。</strong> 在 Return 的回声页面添加日常提醒，输入文字并保存。想让内容轮换，就先保存至少两句。</li>
-  <li><strong>选择要显示的内容。</strong> 在日常提醒页面打开小组件设置，选择要显示的回声。选一句会固定显示；选两句或更多，就会轮流显示。</li>
-  <li><strong>设置多久换一次。</strong> 选好至少两句后，设置轮换间隔。你的选择会自动保存。</li>
-  <li><strong>添加到主屏幕。</strong> 长按主屏幕空白处，进入编辑菜单，添加小组件。在列表中找到 Return，选择能轮换回声的小型或中型小组件，添加后完成编辑。</li>
+  <li>在 Return 中打开<strong>回声 → 日常</strong>，轻点 <strong>＋</strong>。写下一句话，然后轻点“<strong>保存回声</strong>”。通知可以稍后开启。</li>
+  <li>打开“<strong>主屏幕小组件</strong>”，在“<strong>选择回声</strong>”下查看首次设置时预选的日常回声。只保留想在主屏幕或锁定屏幕上显示的内容。以后如果想把新回声放上小组件，请回到这里选择。</li>
+  <li>选择一条会固定显示。选择两条或更多，就能设置“<strong>更换间隔</strong>”，例如“<strong>每小时</strong>”或“<strong>每天一次</strong>”。设置会自动保存。实际更新时间由 iOS 决定。</li>
+  <li>长按主屏幕空白处，轻点“<strong>编辑 → 添加小组件</strong>”，找到 Return。选择小号或中号的“<strong>回声轮换</strong>”，轻点“<strong>添加小组件</strong>”，然后轻点“<strong>完成</strong>”。</li>
 </ol>
 <p class="method-note">需要加入小组件的帮助？查看 <a href="https://support.apple.com/zh-tw/118610" hreflang="zh-Hant-TW" title="Apple 官方说明（繁体中文）">Apple 的小组件设置说明（繁体中文）</a>。</p>
 

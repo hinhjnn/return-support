@@ -23,7 +23,7 @@
   <meta property="og:description" content="自分で書いた言葉やメモを、iPhone のウィジェットに。Return で複数の言葉と切り替える間隔を選び、ホーム画面に追加する手順を紹介します。">
   <meta property="og:url" content="https://withreturn.com/ja/guides/rotate-own-text-iphone-widget/">
   <meta name="twitter:card" content="summary">
-  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://withreturn.com/ja/guides/rotate-own-text-iphone-widget/#article","headline":"iPhone ウィジェットに自分の文字を表示・切り替える方法","description":"自分で書いた言葉やメモを、iPhone のウィジェットに。Return で複数の言葉と切り替える間隔を選び、ホーム画面に追加する手順を紹介します。","mainEntityOfPage":"https://withreturn.com/ja/guides/rotate-own-text-iphone-widget/","inLanguage":"ja","datePublished":"2026-12-10","dateModified":"2026-12-11","author":{"@type":"Organization","name":"Return","url":"https://withreturn.com/ja/"},"publisher":{"@type":"Organization","name":"Return","url":"https://withreturn.com/ja/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Return","item":"https://withreturn.com/ja/"},{"@type":"ListItem","position":2,"name":"使い方ガイド","item":"https://withreturn.com/ja/guides/"},{"@type":"ListItem","position":3,"name":"iPhone ウィジェットに自分の文字を表示・切り替える方法","item":"https://withreturn.com/ja/guides/rotate-own-text-iphone-widget/"}]}]}</script>
+  <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Article","@id":"https://withreturn.com/ja/guides/rotate-own-text-iphone-widget/#article","headline":"自分の言葉が切り替わるウィジェット","description":"自分で書いた言葉やメモを、iPhone のウィジェットに。Return で複数の言葉と切り替える間隔を選び、ホーム画面に追加する手順を紹介します。","mainEntityOfPage":"https://withreturn.com/ja/guides/rotate-own-text-iphone-widget/","inLanguage":"ja","datePublished":"2026-12-10","dateModified":"2026-12-30","author":{"@type":"Organization","name":"Return","url":"https://withreturn.com/ja/"},"publisher":{"@type":"Organization","name":"Return","url":"https://withreturn.com/ja/"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Return","item":"https://withreturn.com/ja/"},{"@type":"ListItem","position":2,"name":"使い方ガイド","item":"https://withreturn.com/ja/guides/"},{"@type":"ListItem","position":3,"name":"自分の言葉が切り替わるウィジェット","item":"https://withreturn.com/ja/guides/rotate-own-text-iphone-widget/"}]}]}</script>
 <link rel="stylesheet" href="/assets/home/bungee.css">
 <link rel="stylesheet" href="/assets/guides.css">
 <link rel="stylesheet" href="/assets/personal-reminders.css?v=20261210-widget-icon">
@@ -64,6 +64,20 @@
   <meta property="og:locale:alternate" content="zh_HK">
   <meta property="og:locale:alternate" content="zh_TW">
   <meta property="og:locale:alternate" content="zh_CN">
+
+<style id="widget-reading">
+article[data-article="09"] #before-install + .widget-example { margin-block-start: 32px; }
+@media (max-width: 700px) {
+  .reader-wrap:has(> article[data-article="09"]) > .breadcrumbs { padding-block: 12px; }
+  article[data-article="09"] .article-heading { margin-block: 12px 20px; }
+  article[data-article="09"] .byline { margin-top: 12px; }
+  article[data-article="09"] .answer { margin-top: 16px; }
+  article[data-article="09"] #before-install { margin-top: 0; }
+  article[data-article="09"] #before-install p + p { margin-top: 8px; }
+  article[data-article="09"] #before-install .download-button { margin-top: 18px; }
+  article[data-article="09"] #before-install + .widget-example { margin-block-start: 24px; }
+}
+</style>
 </head>
 <body class="reader-page" id="top">
 <a class="skip-link" href="#main">記事へスキップ</a>
@@ -72,28 +86,29 @@
   <nav class="breadcrumbs" aria-label="パンくずリスト"><a href="/ja/">Return</a><span aria-hidden="true">/</span><a href="/ja/guides/">使い方ガイド</a></nav>
   <article data-article="09">
     <header class="article-heading">
-      <h1>iPhone ウィジェットに自分の文字を表示・切り替える方法</h1>
+      <h1>自分の言葉が切り替わるウィジェット</h1>
       <p class="byline">Return 開発者によるガイド <span aria-hidden="true">·</span> 公開日 <time datetime="2026-12-10">2026年12月10日</time></p>
-      <p class="answer">iPhone のウィジェットには、1つの言葉を表示したままにしたり、複数を順番に表示したりできます。Return で言葉を <strong>Echo</strong> として保存し、表示したいものを選んで、ホーム画面にウィジェットを追加します。</p>
+      <p class="answer">Return で選んだ言葉が1つなら固定、2つ以上なら順番に表示されます。 <a href="#widget-example">表示例を見る</a></p>
     </header>
     <div class="article-body compact-guide">
+<div class="product-access" id="before-install">
+  <p class="product-compatibility">iOS 26.5 以降の iPhone が必要です。設定時にスクリーンタイムへのアクセスを許可し、アプリを1つ以上選びます。</p>
+  <p>初めて設定を終えてから5日間は体験期間です。自動で有料プランに移行することはありません。その後、文章の追加・編集や個人向けのリマインダーにはメンバーシップが必要です。</p>
+  <a class="download-button" href="https://apps.apple.com/app/id6804269652?pt=128983218&amp;ct=return_guide_09_ja&amp;mt=8" data-app-store data-article="09" data-placement="setup" data-moment="day">iPhone 版 Return をダウンロード</a>
+</div>
+
 <figure class="widget-example" id="widget-example">
   <div class="widget-screenshot">
     <img src="/assets/guides/ja/return-home-screen-widgets.svg?v=20261211-locales" width="941" height="2048" alt="Return のアプリアイコンと、「今日、全部やらなくてもいい。」という言葉を表示した2つのウィジェットがある iPhone ホーム画面のイメージ。" decoding="async">
   </div>
   <figcaption>自分の言葉を、2つのウィジェットサイズで。画面イメージ。</figcaption>
 </figure>
-<div class="product-access">
-  <a class="download-button" href="https://apps.apple.com/app/id6804269652?pt=128983218&amp;ct=return_guide_09_ja&amp;mt=8" data-app-store data-article="09" data-placement="setup" data-moment="day">iPhone 版 Return をダウンロード</a>
-
-  <p class="product-compatibility">iPhone 対応 · iOS 26.5 以降</p>
-</div>
 <h2 id="setup">文字が切り替わるウィジェットの設定</h2>
 <ol class="steps">
-  <li><strong>言葉を書く。</strong> Return で日々のリマインダー用の Echo を開き、「＋」から言葉を追加して保存します。順番に表示したい場合は、2つ以上保存してください。</li>
-  <li><strong>表示する言葉を選ぶ。</strong> 同じ画面からホーム画面ウィジェットの設定を開き、表示する Echo を選びます。1つならそのまま表示し、2つ以上なら順番に切り替わります。</li>
-  <li><strong>切り替える間隔を選ぶ。</strong> 2つ以上の言葉を選ぶと、1時間ごと、1日1回など、切り替え間隔を選べます。選択内容は自動で保存されます。</li>
-  <li><strong>ウィジェットを追加する。</strong> ホーム画面の何もない場所を長押しし、<strong>「編集」→「ウィジェットを追加」</strong>から Return を探します。Echo が自動で切り替わるウィジェットの小または中サイズを選び、<strong>「ウィジェットを追加」</strong>、最後に<strong>「完了」</strong>をタップします。</li>
+  <li>Return で「<strong>エコー → 日常</strong>」を開き、「<strong>＋</strong>」をタップします。自分の言葉を入力し、「<strong>エコーを保存</strong>」をタップします。通知は後から有効にできます。</li>
+  <li>「<strong>ホーム画面ウィジェット</strong>」を開き、「<strong>ウィジェットに表示するエコーを選ぶ</strong>」で初回に選択されているエコーを確認します。ホーム画面やロック画面に表示したいものだけを残してください。後から書いたエコーも、ここで選べます。</li>
+  <li>1つなら固定で表示されます。2つ以上選ぶと「<strong>切り替え間隔</strong>」が表示され、「<strong>1時間ごと</strong>」や「<strong>1日1回</strong>」を選べます。設定は自動保存されます。実際の更新時刻は iOS が決めます。</li>
+  <li>ホーム画面の空いている場所を長押しして、「<strong>編集 → ウィジェットを追加</strong>」から Return を探します。「<strong>エコーの自動切り替え</strong>」の小または中サイズを選び、「<strong>ウィジェットを追加</strong>」、「<strong>完了</strong>」の順にタップします。</li>
 </ol>
 <p class="method-note">iPhone のウィジェットの選び方は、<a href="https://support.apple.com/en-us/118610">Apple のウィジェット設定ガイド（英語）</a>をご覧ください。</p>
 
